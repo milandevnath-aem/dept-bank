@@ -1,14 +1,14 @@
 {
   "mappings": [
-    "/content/crossindustrydemo-bfsi/language-masters/en:/",
-    "/content/crossindustrydemo-bfsi/language-masters/en/:/en/",
-    "/content/crossindustrydemo-bfsi/configuration:/.helix/config.json",
-    "/content/crossindustrydemo-bfsi/metadata:/metadata.json",
-    "/content/crossindustrydemo-bfsi/redirects:/redirects.json",
-    "/content/crossindustrydemo-bfsi/placeholders:/placeholders.json"
+    "/content/dept-bank/language-masters/en:/",
+    "/content/dept-bank/language-masters/en/:/en/",
+    "/content/dept-bank/configuration:/.helix/config.json",
+    "/content/dept-bank/metadata:/metadata.json",
+    "/content/dept-bank/redirects:/redirects.json",
+    "/content/dept-bank/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/crossindustrydemo-bfsi/",
-    "/content/dam/crossindustrydemo-bfsi/"
+    "/content/dept-bank/",
+    "/content/dam/dept-bank/"
   ]
 }
